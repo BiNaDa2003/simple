@@ -1,0 +1,65 @@
+/* මුළු පිටුවේම පොදු පෙනුම */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ශීර්ෂය (Header) */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ප්‍රධාන අන්තර්ගතය අඩංගු කොටුව */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* මාතෘකා වල පෙනුම */
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* ලැයිස්තු (Lists) */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* සබැඳි (Links) */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* පින්තූරයක් ඇතුළත් කළහොත් එහි පෙනුම */
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+}
